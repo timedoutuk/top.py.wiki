@@ -34,8 +34,8 @@
 | bio | str | `None`|
 | banner_url | str | `None` |
 | socials | [WeakRef](//docs.top.gg/api/user/) | |
-| colour | [Colour](#colour) | |
-| color | [Colour](#colour) | |
+| colour | [Colour](//discordpy.readthedocs.io/en/latest/api.html#discord.Colour) | |
+| color | *alias for self.colour* | |
 | supporter | bool | `False` |
 | site_mod | bool | `False` |
 | site_admin | bool | `False` |
