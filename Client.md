@@ -41,6 +41,15 @@
 | site_admin | bool | `False` |
 | certified | bool | `False` |
 
+## SimpleUser
+
+| attribute name | attribute type | default value |
+| -------------- | -------------- | ------------- |
+| id | int | |
+| username | str | |
+| discriminator | str | `#0000` |
+| avatar | str | |
+
 ---
 
 *async* `fetch_bot(bot_id: int, *, fail_if_ratelimited: bool = False)`
