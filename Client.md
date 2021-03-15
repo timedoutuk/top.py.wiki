@@ -21,6 +21,26 @@
 | featured_guilds | List[int] | `[]` |
 | invite | str | |
 
+## User
+
+| attribute name | attribute type | default value |
+| -------------- | -------------- | ------------- |
+| id | int | |
+| username | str | |
+| discriminator | str | |
+| avatar_url | str | `None` |
+| default_avatar | str | |
+| avatar | str | avatar_url or default_avatar |
+| bio | str | `None`|
+| banner_url | str | `None` |
+| socials | [WeakRef](//docs.top.gg/api/user/) | |
+| colour | [Colour](#colour) | |
+| color | [Colour](#colour) | |
+| supporter | bool | `False` |
+| site_mod | bool | `False` |
+| site_admin | bool | `False` |
+| certified | bool | `False` |
+
 ---
 
 *async* `fetch_bot(bot_id: int, *, fail_if_ratelimited: bool = False)`
