@@ -21,6 +21,7 @@
 | featured_guilds | List[int] | `[]` |
 | invite | str | |
 
+
 `user(state = none)`
 
 Returns a discord.User object from self.id.
@@ -49,6 +50,7 @@ Returns [discord.User](//discordpy.readthedocs.io/en/latest/api.html#discord.Use
 | site_mod | bool | `False` |
 | site_admin | bool | `False` |
 | certified | bool | `False` |
+
 
 `user(state = none)`
 
