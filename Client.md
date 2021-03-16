@@ -155,3 +155,13 @@ Gets public stats on a bot (i.e. guild count, shard count)
 > In a later update, `bot_id` will be replaced with `bot`, and will take a `discord.User` over `int`.
 
 Returns: [BotStats](#botstats)
+
+---
+
+*async* `post_stats(stats: dict = None)`
+
+Posts public stats to your top.gg page.
+
+* stats: if provided, will be automatically generated. It's best you do this.
+
+Returns: `int` - the number of servers posted.
