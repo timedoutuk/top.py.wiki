@@ -103,9 +103,20 @@ Returns: A list of [bot](#bot) objects.
 
 Similar to fetch_bots, except allows for requesting more than 500.
 This is equivalent to:
+
 ```python
 batch_one = await TopGG.fetch_bots(500)
 batch_two = await TopGG.fetch_bots(500, offset=500)
 batch_three = await TopGG.fetch_bots(500, offset=1000)
 ...
 ```
+
+--- 
+
+*async* `fetch_votes(fail_if_ratelimited: bool = True)`
+
+Fetches the most recent 1,000 voters for the current bot.
+
+* fail_if_ratelimited: if True, will raise Ratelimited instead of waiting the ratelimit out.
+
+Returns: A list of [SimpleUser](#simpleuser)s
