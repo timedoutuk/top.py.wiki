@@ -78,6 +78,7 @@ Returns [discord.User](//discordpy.readthedocs.io/en/latest/api.html#discord.Use
 | shards         | Dict[int, int] |               |
 | shard_count    | int            | 0             |
 | reliable       | bool           |               |
+
 *Note: the `reliable` attribute is `True` when the length of `shards` is that of `shard_count`, and the sum of `shards` values is the same as `server_count`*
 
 # Functions
