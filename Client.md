@@ -50,7 +50,7 @@
 | discriminator | str | `#0000` |
 | avatar | str | |
 
----
+# Functions
 
 *async* `fetch_bot(bot_id: int, *, fail_if_ratelimited: bool = False)`
 
@@ -62,3 +62,9 @@ fail_if_ratelimited: Whether to raise an error if we get ratelimited or just
 wait an hour
 
 Returns: A [bot](#bot) model
+
+---
+
+*async* `fetch_bot(limit: int = 50, offset: int = 0, search: dict = None, sort: str = None, fail_if_ratelimited: bool = True)`
+
+Fetches up to &lt;limit&gt; [bot](#bot)s. It's best you read [top.gg's docs](//docs.top.gg) on this one.
