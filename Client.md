@@ -70,6 +70,16 @@ Returns [discord.User](//discordpy.readthedocs.io/en/latest/api.html#discord.Use
 | discriminator | str | `#0000` |
 | avatar | str | |
 
+## BotStats
+
+| attribute name | attribute type | default value |
+| -------------- | -------------- | ------------- |
+| server_count   | int            | 0             |
+| shards         | Dict[int, int] |               |
+| shard_count    | int            | 0             |
+| reliable       | bool           |               |
+*Note: the `reliable` attribute is `True` when the length of `shards` is that of `shard_count`, and the sum of `shards` values is the same as `server_count`*
+
 # Functions
 
 *async* `fetch_bot(bot_id: int, *, fail_if_ratelimited: bool = False)`
@@ -120,3 +130,27 @@ Fetches the most recent 1,000 voters for the current bot.
 * fail_if_ratelimited: if True, will raise Ratelimited instead of waiting the ratelimit out.
 
 Returns: A list of [SimpleUser](#simpleuser)s
+
+--- 
+
+*async* `upvote_check(user_id: int, fail_if_ratelimited: bool = True)`
+
+Checks if the user <user_id> has voted or not.
+
+> Warning!
+>
+> In a later update, `user_id` will be replaced with `user`, and will take a `discord.User` over `int`.
+
+Returns: True if the user has voted, otherwise False.
+
+---
+
+*async* `get_stats(bot_id: int)`
+
+Gets public stats on a bot (i.e. guild count, shard count)
+
+> Warning!
+>
+> In a later update, `bot_id` will be replaced with `bot`, and will take a `discord.User` over `int`.
+
+Returns: [BotStats](#botstats)
