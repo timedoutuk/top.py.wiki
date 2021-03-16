@@ -89,4 +89,11 @@ Returns: A [bot](#bot) model
 
 Fetches up to &lt;limit&gt; [bot](#bot)s. It's best you read [top.gg's docs](//docs.top.gg) on this one.
 
-limit: Up to this many [bot](#bot)s will be fetched.
+* limit: Up to this many [bot](#bot)s will be fetched.
+* offset: just read top.gg's docs for this one
+* search: Search options (e.g. `{"library": "discord.py"}`)
+* sort: gg's docs don't explain much to be honest
+* fail_if_ratelimited: Whether to raise an error if we get ratelimited or just 
+wait an hour
+
+Returns: A list of [bot](#bot) objects.
