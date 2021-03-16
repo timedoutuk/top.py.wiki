@@ -21,6 +21,15 @@
 | featured_guilds | List[int] | `[]` |
 | invite | str | |
 
+`user(state = none)`
+
+Returns a discord.User object from self.id.
+
+Unless you constructed this yourself (don't), it's usually safe to leave `state` blank. 
+If for whatever reason you need to provide a state, make sure it has a `get_user` attribute.
+
+Returns [discord.User](//discordpy.readthedocs.io/en/latest/api.html#discord.User)
+
 ## User
 
 | attribute name | attribute type | default value |
@@ -40,6 +49,15 @@
 | site_mod | bool | `False` |
 | site_admin | bool | `False` |
 | certified | bool | `False` |
+
+`user(state = none)`
+
+Returns a discord.User object from self.id.
+
+Unless you constructed this yourself (don't), it's usually safe to leave `state` blank. 
+If for whatever reason you need to provide a state, make sure it has a `get_user` attribute.
+
+Returns [discord.User](//discordpy.readthedocs.io/en/latest/api.html#discord.User)
 
 ## SimpleUser
 
@@ -68,3 +86,5 @@ Returns: A [bot](#bot) model
 *async* `fetch_bot(limit: int = 50, offset: int = 0, search: dict = None, sort: str = None, fail_if_ratelimited: bool = True)`
 
 Fetches up to &lt;limit&gt; [bot](#bot)s. It's best you read [top.gg's docs](//docs.top.gg) on this one.
+
+limit: Up to this many [bot](#bot)s will be fetched.
