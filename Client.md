@@ -76,9 +76,8 @@ Returns [discord.User](//discordpy.readthedocs.io/en/latest/api.html#discord.Use
 
 Fetches a bot from top.gg
 
-bot_id: The bot's client ID
-
-fail_if_ratelimited: Whether to raise an error if we get ratelimited or just 
+* bot_id: The bot's client ID
+* fail_if_ratelimited: Whether to raise an error if we get ratelimited or just 
 wait an hour
 
 Returns: A [bot](#bot) model
