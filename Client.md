@@ -84,11 +84,11 @@ Returns: A [bot](#bot) model
 
 ---
 
-*async* `fetch_bot(limit: int = 50, offset: int = 0, search: dict = None, sort: str = None, fail_if_ratelimited: bool = True)`
+*async* `fetch_bots(limit: int = 50, offset: int = 0, search: dict = None, sort: str = None, fail_if_ratelimited: bool = True)`
 
 Fetches up to &lt;limit&gt; [bot](#bot)s. It's best you read [top.gg's docs](//docs.top.gg) on this one.
 
-* limit: Up to this many [bot](#bot)s will be fetched.
+* limit: Up to this many [bot](#bot)s will be fetched. Maximum of 500.
 * offset: just read top.gg's docs for this one
 * search: Search options (e.g. `{"library": "discord.py"}`)
 * sort: gg's docs don't explain much to be honest
@@ -96,3 +96,16 @@ Fetches up to &lt;limit&gt; [bot](#bot)s. It's best you read [top.gg's docs](//d
 wait an hour
 
 Returns: A list of [bot](#bot) objects.
+
+---
+
+*async* `bulk_fetch_bots(limit: int = 500, *args)`
+
+Similar to fetch_bots, except allows for requesting more than 500.
+This is equivalent to:
+```python
+batch_one = await TopGG.fetch_bots(500)
+batch_two = await TopGG.fetch_bots(500, offset=500)
+batch_three = await TopGG.fetch_bots(500, offset=1000)
+...
+```
